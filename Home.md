@@ -2,6 +2,7 @@ Welcome to the Project_1_Unity wiki!
 
 ## Meeting Notes:
 ### Week 5
+* [September 16, 2021](https://github.com/RevatureSFNTraining/Project_1_Unity/wiki/9-16-Standup)
 * [September 15, 2021](https://github.com/RevatureSFNTraining/Project_1_Unity/wiki/September-15,-2021)
 * [September 14, 2021](https://github.com/RevatureSFNTraining/Project_1_Unity/wiki/9-14-Standup)
 * [September 13, 2021](https://github.com/RevatureSFNTraining/Project_1_Unity/wiki/9-13-Standup)
